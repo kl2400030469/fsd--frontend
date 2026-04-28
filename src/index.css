@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #F9FAFB;
+  --bg-secondary: #FFFFFF;
+  --text-primary: #111827;
+  --text-secondary: #4B5563;
+  --border-color: #E5E7EB;
+  --accent-color: #2563EB;
+  --accent-secondary: #3B82F6;
+  --card-bg: #FFFFFF;
+  --success-color: #10B981;
+  --error-color: #EF4444;
+}
+
+.dark {
+  --bg-primary: #030712;
+  --bg-secondary: #111827;
+  --text-primary: #F9FAFB;
+  --text-secondary: #9CA3AF;
+  --border-color: #1F2937;
+  --accent-color: #3B82F6;
+  --accent-secondary: #60A5FA;
+  --card-bg: #111827;
+  --success-color: #059669;
+  --error-color: #DC2626;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-[var(--text-primary)];
+  }
+}
+
